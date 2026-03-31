@@ -65,6 +65,6 @@ Le fichier `AndroidManifest.xml` inclut :
 4. Lancez l'application sur un émulateur ou un smartphone.
 
 ## 📺 Démo Vidéo
-*(Ajoutez votre lien ou fichier vidéo ici)*
+
 
 
