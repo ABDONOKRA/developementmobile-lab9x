@@ -65,6 +65,6 @@ Le fichier `AndroidManifest.xml` inclut :
 4. Lancez l'application sur un émulateur ou un smartphone.
 
 ## 📺 Démo Vidéo
-
+https://github.com/ABDONOKRA/developementmobile-lab9x/issues/1
 
 
